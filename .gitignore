@@ -1,0 +1,46 @@
+# Environment and secrets
+.env
+.env.local
+*.env
+
+# Models (downloaded weights)
+models/*.pth
+models/*.onnx
+!models/.gitkeep
+
+# Uploads and outputs
+uploads/*
+!uploads/.gitkeep
+outputs/
+!outputs/.gitkeep
+!outputs/stages/.gitkeep
+!outputs/reports/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+.env.example
